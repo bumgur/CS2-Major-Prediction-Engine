@@ -1,0 +1,115 @@
+date,team_a,team_b,winner,stage,format,source
+2026-11-02,Natus Vincere,Falcons,Natus Vincere,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-02,The MongolZ,Legacy,The MongolZ,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-02,G2,PARIVISION,PARIVISION,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-02,MOUZ,TYLOO,MOUZ,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-02,FURIA,FaZe,FURIA,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-02,BETBOOM,9z,BETBOOM,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-02,Aurora,Liquid,Liquid,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-03,Natus Vincere,FURIA,FURIA,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-03,The MongolZ,HEROIC,The MongolZ,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-03,G2,Aurora,Aurora,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-03,MOUZ,BETBOOM,MOUZ,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-03,Falcons,FaZe,Falcons,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-03,Legacy,B8,B8,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-04,Natus Vincere,Falcons,Natus Vincere,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-04,Natus Vincere,B8,Natus Vincere,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-04,The MongolZ,FURIA,The MongolZ,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-04,MOUZ,PARIVISION,MOUZ,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-04,BETBOOM,Liquid,BETBOOM,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-04,BETBOOM,Aurora,BETBOOM,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-04,Falcons,HEROIC,Falcons,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-06,Natus Vincere,PARIVISION,Natus Vincere,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-06,FURIA,BETBOOM,BETBOOM,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-07,Natus Vincere,The MongolZ,The MongolZ,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-07,MOUZ,BETBOOM,MOUZ,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-08,Natus Vincere,BETBOOM,Natus Vincere,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-08,The MongolZ,MOUZ,MOUZ,0,bo5,"pre-Major, after VRS snapshot"
+2026-11-11,FUT,Spirit,Spirit,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-11,G2,MOUZ,G2,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-11,FURIA,Legacy,FURIA,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-11,Vitality,Falcons,Vitality,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-12,FUT,MOUZ,MOUZ,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-12,G2,Spirit,Spirit,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-12,FURIA,Vitality,FURIA,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-12,Falcons,Legacy,Falcons,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-13,G2,Falcons,Falcons,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-13,MOUZ,Vitality,MOUZ,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-14,MOUZ,Spirit,Spirit,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-14,FURIA,Falcons,FURIA,0,bo3,"pre-Major, after VRS snapshot"
+2026-11-15,FURIA,Spirit,FURIA,0,bo5,"pre-Major, after VRS snapshot"
+2026-11-24,Eternal Fire,DENDELE,Eternal Fire,1,bo1,hltv
+2026-11-24,FlyQuest,Eternal Fire,FlyQuest,1,bo1,hltv
+2026-11-24,FlyQuest,PARIVISION,FlyQuest,1,bo1,hltv
+2026-11-24,Liquid,GOSH,Liquid,1,bo1,hltv
+2026-11-24,Liquid,Wildcard,Liquid,1,bo1,hltv
+2026-11-24,Ninjas in Pyjamas,Lynn Vision,Ninjas in Pyjamas,1,bo1,hltv
+2026-11-24,Ninjas in Pyjamas,M80,Ninjas in Pyjamas,1,bo1,hltv
+2026-11-24,PARIVISION,DENDELE,PARIVISION,1,bo1,hltv
+2026-11-25,Eternal Fire,100 Thieves,Eternal Fire,1,bo1,hltv
+2026-11-25,FlyQuest,Imperial,FlyQuest,1,bo3,hltv
+2026-11-25,Ninjas in Pyjamas,Liquid,Ninjas in Pyjamas,1,bo3,hltv
+2026-11-25,PARIVISION,FaZe,PARIVISION,1,bo1,hltv
+2026-11-26,Eternal Fire,M80,Eternal Fire,1,bo3,hltv
+2026-11-26,Liquid,Imperial,Liquid,1,bo3,hltv
+2026-11-26,PARIVISION,Lynn Vision,PARIVISION,1,bo3,hltv
+2026-11-27,100 Thieves,M80,100 Thieves,1,bo3,inferred: 100T played Stage 2
+2026-11-27,Imperial,Wildcard,Imperial,1,bo3,inferred: Imperial played Stage 2
+2026-11-27,Lynn Vision,HEROIC,Lynn Vision,1,bo3,Stage 1 bracket image
+2026-11-28,1win,Eternal Fire,1win,2,bo1,hltv
+2026-11-28,1win,The MongolZ,1win,2,bo1,hltv
+2026-11-28,Astralis,Imperial,Astralis,2,bo1,hltv
+2026-11-28,Astralis,Natus Vincere,Astralis,2,bo1,hltv
+2026-11-28,FUT,100 Thieves,FUT,2,bo1,hltv
+2026-11-28,FUT,FlyQuest,FUT,2,bo1,hltv
+2026-11-28,G2,Liquid,G2,2,bo1,hltv
+2026-11-28,G2,Ninjas in Pyjamas,G2,2,bo1,hltv
+2026-11-28,Ninjas in Pyjamas,Nemiga,Ninjas in Pyjamas,2,bo1,hltv
+2026-11-28,Eternal Fire,Liquid,Liquid,2,bo1,hltv
+2026-11-28,PARIVISION,Natus Vincere,Natus Vincere,2,bo1,hltv
+2026-11-28,PARIVISION,FlyQuest,FlyQuest,2,bo1,hltv
+2026-11-28,Lynn Vision,The MongolZ,The MongolZ,2,bo1,hltv
+2026-11-28,Lynn Vision,Nemiga,Nemiga,2,bo1,hltv
+2026-11-28,Imperial,MIBR,MIBR,2,bo1,hltv
+2026-11-28,MIBR,100 Thieves,100 Thieves,2,bo1,hltv
+2026-11-29,FUT,Astralis,FUT,2,bo3,hltv
+2026-11-29,G2,1win,G2,2,bo3,hltv
+2026-11-29,Ninjas in Pyjamas,MIBR,Ninjas in Pyjamas,2,bo1,hltv
+2026-11-29,Eternal Fire,Lynn Vision,Eternal Fire,2,bo3,hltv
+2026-11-29,PARIVISION,Imperial,PARIVISION,2,bo3,hltv
+2026-11-29,Nemiga,100 Thieves,Nemiga,2,bo1,hltv
+2026-11-29,FlyQuest,The MongolZ,The MongolZ,2,bo1,hltv
+2026-11-29,Natus Vincere,Liquid,Natus Vincere,2,bo1,hltv
+2026-11-30,1win,Nemiga,1win,2,bo3,hltv
+2026-11-30,Astralis,The MongolZ,Astralis,2,bo3,hltv
+2026-11-30,Ninjas in Pyjamas,Natus Vincere,Ninjas in Pyjamas,2,bo3,hltv
+2026-11-30,Eternal Fire,FlyQuest,FlyQuest,2,bo3,hltv
+2026-11-30,PARIVISION,100 Thieves,100 Thieves,2,bo3,hltv
+2026-11-30,Liquid,MIBR,MIBR,2,bo3,hltv
+2026-12-01,Nemiga,MIBR,Nemiga,2,bo3,hltv
+2026-12-01,100 Thieves,FlyQuest,100 Thieves,2,bo3,hltv
+2026-12-01,The MongolZ,Natus Vincere,Natus Vincere,2,bo3,hltv
+2026-12-02,FUT,MOUZ,FUT,3,bo3,hltv
+2026-12-02,Spirit,Astralis,Spirit,3,bo3,hltv
+2026-12-02,FURIA,Ninjas in Pyjamas,FURIA,3,bo3,hltv
+2026-12-02,1win,Aurora,1win,3,bo3,hltv
+2026-12-02,G2,Vitality,G2,3,bo3,hltv
+2026-12-02,Natus Vincere,Legacy,Natus Vincere,3,bo3,hltv
+2026-12-03,FUT,G2,FUT,3,bo3,hltv
+2026-12-03,Spirit,Nemiga,Spirit,3,bo3,hltv
+2026-12-03,FURIA,Natus Vincere,FURIA,3,bo3,hltv
+2026-12-03,1win,Falcons,1win,3,bo3,hltv
+2026-12-03,Vitality,Astralis,Vitality,3,bo3,hltv
+2026-12-03,Ninjas in Pyjamas,Aurora,Ninjas in Pyjamas,3,bo3,hltv
+2026-12-04,FUT,Spirit,FUT,3,bo3,hltv
+2026-12-04,FURIA,1win,FURIA,3,bo3,hltv
+2026-12-04,Vitality,Natus Vincere,Vitality,3,bo3,hltv
+2026-12-04,Ninjas in Pyjamas,Falcons,Ninjas in Pyjamas,3,bo3,hltv
+2026-12-04,G2,Legacy,G2,3,bo3,hltv
+2026-12-05,G2,Spirit,G2,3,bo3,hltv
+2026-12-05,1win,MOUZ,1win,3,bo3,hltv
+2026-12-05,Vitality,Ninjas in Pyjamas,Vitality,3,bo3,hltv
+2026-12-05,Natus Vincere,BETBOOM,Natus Vincere,3,bo3,hltv
+2026-12-06,Spirit,MOUZ,Spirit,3,bo3,hltv
+2026-12-06,Ninjas in Pyjamas,Legacy,Ninjas in Pyjamas,3,bo3,hltv
+2026-12-06,Natus Vincere,Aurora,Natus Vincere,3,bo3,hltv

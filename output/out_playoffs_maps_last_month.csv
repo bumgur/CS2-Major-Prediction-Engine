@@ -1,0 +1,57 @@
+scenario,team,p_win_qf,p_final,p_champion
+base,G2,0.4952,0.211,0.0829
+base,Ninjas in Pyjamas,0.5048,0.2416,0.09025
+base,FUT,0.5319,0.2972,0.1387
+base,Natus Vincere,0.4681,0.2502,0.10785
+base,Vitality,0.5714,0.269,0.1565
+base,1win,0.4286,0.15255,0.06875
+base,FURIA,0.57965,0.3605,0.2371
+base,Spirit,0.42035,0.21795,0.11795
+vrs_only,G2,0.53065,0.25035,0.08165
+vrs_only,Ninjas in Pyjamas,0.46935,0.2059,0.06295
+vrs_only,FUT,0.5757,0.33305,0.13175
+vrs_only,Natus Vincere,0.4243,0.2107,0.0654
+vrs_only,Vitality,0.68115,0.3599,0.2485
+vrs_only,1win,0.31885,0.106,0.0485
+vrs_only,FURIA,0.5421,0.30125,0.20885
+vrs_only,Spirit,0.4579,0.23285,0.1524
+no_major_update,G2,0.5385,0.2386,0.0814
+no_major_update,Ninjas in Pyjamas,0.4615,0.2103,0.06055
+no_major_update,FUT,0.537,0.30455,0.12565
+no_major_update,Natus Vincere,0.463,0.24655,0.08595
+no_major_update,Vitality,0.67285,0.36535,0.25645
+no_major_update,1win,0.32715,0.11315,0.05255
+no_major_update,FURIA,0.51815,0.2865,0.19
+no_major_update,Spirit,0.48185,0.235,0.14745
+heavy_major_update,G2,0.5146,0.2165,0.0839
+heavy_major_update,Ninjas in Pyjamas,0.4854,0.2264,0.0825
+heavy_major_update,FUT,0.5447,0.3113,0.15315
+heavy_major_update,Natus Vincere,0.4553,0.2458,0.1035
+heavy_major_update,Vitality,0.53895,0.23925,0.1296
+heavy_major_update,1win,0.46105,0.1652,0.07565
+heavy_major_update,FURIA,0.61415,0.40325,0.27275
+heavy_major_update,Spirit,0.38585,0.1923,0.09895
+high_uncertainty,G2,0.5031,0.2151,0.08275
+high_uncertainty,Ninjas in Pyjamas,0.4969,0.2331,0.0862
+high_uncertainty,FUT,0.53315,0.29965,0.14465
+high_uncertainty,Natus Vincere,0.46685,0.25215,0.10595
+high_uncertainty,Vitality,0.56925,0.2721,0.1571
+high_uncertainty,1win,0.43075,0.1562,0.07395
+high_uncertainty,FURIA,0.58015,0.3588,0.2328
+high_uncertainty,Spirit,0.41985,0.2129,0.1166
+no_maps,G2,0.4955,0.22805,0.08385
+no_maps,Ninjas in Pyjamas,0.5045,0.2371,0.0868
+no_maps,FUT,0.56065,0.31505,0.14615
+no_maps,Natus Vincere,0.43935,0.2198,0.08305
+no_maps,Vitality,0.5828,0.25605,0.14895
+no_maps,1win,0.4172,0.1582,0.07635
+no_maps,FURIA,0.60325,0.3748,0.25395
+no_maps,Spirit,0.39675,0.21095,0.1209
+no_roster_penalty,G2,0.5073,0.2136,0.0832
+no_roster_penalty,Ninjas in Pyjamas,0.4927,0.23255,0.08545
+no_roster_penalty,FUT,0.52435,0.2963,0.1432
+no_roster_penalty,Natus Vincere,0.47565,0.25755,0.1069
+no_roster_penalty,Vitality,0.57215,0.2711,0.1595
+no_roster_penalty,1win,0.42785,0.1527,0.0667
+no_roster_penalty,FURIA,0.5804,0.3626,0.2389
+no_roster_penalty,Spirit,0.4196,0.2136,0.11615
