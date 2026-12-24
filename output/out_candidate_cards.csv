@@ -1,0 +1,7 @@
+card,found_in,mean_p5,worst_p5,base_p5,base,vrs_only,no_major_update,heavy_major_update,high_uncertainty,no_maps,half_maps,jetlag_4_exp_plus10,fatigue_minus10,no_roster_penalty,permaban_minus100
+"3-0: FURIA, MOUZ | adv: Aurora, BETBOOM, Falcons, Natus Vincere, Spirit, Vitality | 0-3: 100 Thieves, Astralis",high_uncertainty,0.23626363636363637,0.2146,0.2352,0.235,0.26,0.247,0.215,0.233,0.241,0.241,0.226,0.237,0.226,0.238
+"3-0: FURIA, MOUZ | adv: Aurora, BETBOOM, Falcons, Natus Vincere, Spirit, Vitality | 0-3: 100 Thieves, Legacy",base,0.23506363636363636,0.2188,0.233,0.233,0.237,0.219,0.238,0.234,0.241,0.245,0.226,0.244,0.228,0.242
+"3-0: FURIA, MOUZ | adv: Aurora, BETBOOM, Falcons, Natus Vincere, Spirit, Vitality | 0-3: Astralis, Legacy",no_maps,0.23042727272727273,0.2164,0.2322,0.232,0.226,0.222,0.232,0.231,0.237,0.245,0.222,0.24,0.216,0.231
+"3-0: MOUZ, Vitality | adv: Aurora, BETBOOM, Falcons, FURIA, FUT, Spirit | 0-3: 100 Thieves, Astralis",vrs_only,0.22041818181818182,0.183,0.2148,0.215,0.275,0.254,0.183,0.206,0.235,0.222,0.207,0.215,0.206,0.206
+"3-0: FURIA, MOUZ | adv: BETBOOM, Falcons, Natus Vincere, Ninjas in Pyjamas, Spirit, Vitality | 0-3: 100 Thieves, Legacy",heavy_major_update,0.21343636363636365,0.175,0.2109,0.211,0.186,0.175,0.237,0.212,0.231,0.23,0.21,0.228,0.207,0.222
+"3-0: FURIA, MOUZ | adv: Aurora, BETBOOM, Falcons, Legacy, Spirit, Vitality | 0-3: 100 Thieves, Ninjas in Pyjamas",no_major_update,0.2094909090909091,0.1653,0.1967,0.197,0.287,0.262,0.165,0.194,0.205,0.204,0.188,0.206,0.197,0.2
